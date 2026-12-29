@@ -64,5 +64,8 @@
     "vite": "^6.1.0",
     "vitest": "^3.2.1",
     "web-vitals": "^4.2.4"
+  },
+  "overrides": {
+    "node-forge": "1.6.0"
   }
 }
